@@ -1,0 +1,1 @@
+Area publica onde são descritos os carros conforme a categoria (Formula 1, 2 , 3 ou E)
